@@ -145,6 +145,13 @@ My personal digital portfolio showcasing my work, skills and developer journey.
 \<div align="center">
 
 ### CONTRIBUTION MAP
+<div align="center">
+
+### CONTRIBUTION SNAKE
+
+<img src="https://raw.githubusercontent.com/komalkant-mohapatro/komalkant-mohapatro/output/github-contribution-grid-snake-dark.svg" width="100%">
+
+</div>
 
 `05 / EVERY COMMIT TELLS A STORY`
 
