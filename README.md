@@ -1,4 +1,4 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,35:172554,70:4C1D95,100:0891B2&text=KOMALKANT&fontSize=75&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=ENGINEERING%20THE%20FUTURE&descSize=18&descAlignY=60)
+![Header](https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,35:172554,70:4C1D95,100:0891B2&text=KOMALKANT&fontSize=40&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=ENGINEERING%20THE%20FUTURE&descSize=18&descAlignY=60)
 
 <div align="center">
 
