@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:050505,50:171717,100:303030&text=KOMALKANT MOHAPATRO&fontSize=60&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=MOHAPATRO%20%7C%20ENGINEERING%20THE%20FUTURE&descSize=13&descAlignY=58" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:050505,50:171717,100:303030&text=KOMALKANTMOHAPATRO&fontSize=60&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=MOHAPATRO%20%7C%20ENGINEERING%20THE%20FUTURE&descSize=13&descAlignY=58" />
 
 <br/>
 
