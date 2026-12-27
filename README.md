@@ -1,24 +1,26 @@
-\<div align="center">
+<div align="center">
 
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=260&color=0:050505,50:171717,100:303030&text=KOMALKANT&fontSize=65&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=MOHAPATRO%20%7C%20ENGINEERING%20THE%20FUTURE&descSize=13&descAlignY=58](https://capsule-render.vercel.app/api?type=waving\&height=260\&color=0:050505,50:171717,100:303030\&text=KOMALKANT\&fontSize=65\&fontColor=FFFFFF\&fontAlignY=38\&animation=fadeIn\&desc=MOHAPATRO%20%7C%20ENGINEERING%20THE%20FUTURE\&descSize=13\&descAlignY=58)"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:050505,50:171717,100:303030&text=KOMALKANT&fontSize=65&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=MOHAPATRO%20%7C%20ENGINEERING%20THE%20FUTURE&descSize=13&descAlignY=58" />
 
-\<br/>
+<br/>
 
-\<img src="[https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=B0B0B0&center=true&vCenter=true&width=650&lines=Computer+Science+Undergraduate.;Exploring+Data+Science+%26+AI.;Building+with+Cloud+%26+Linux.;Turning+Ideas+Into+Reality](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono\&weight=500\&size=16\&duration=3000\&pause=1000\&color=B0B0B0\&center=true\&vCenter=true\&width=650\&lines=Computer+Science+Undergraduate.;Exploring+Data+Science+%26+AI.;Building+with+Cloud+%26+Linux.;Turning+Ideas+Into+Reality)."/>
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=B0B0B0&center=true&vCenter=true&width=650&lines=Computer+Science+Undergraduate;Exploring+Data+Science+%26+AI;Building+with+Cloud+%26+Linux;Turning+Ideas+Into+Reality" />
 
-\<br/>\<br/>
+<br/><br/>
 
-\
+<a href="https://github.com/komalkant-mohapatro">
+<img src="https://img.shields.io/badge/GITHUB-FFFFFF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
+<a href="https://komalkant-portfolio.vercel.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-171717?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
-\<br/>
+<br/><br/>
 
-\</div>
+</div>
 
 ---
-
-\<div align="center">
-
 ### THE PERSON BEHIND THE CODE
 
 `01 / INTRODUCTION`
