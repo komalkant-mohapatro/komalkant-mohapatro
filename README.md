@@ -149,7 +149,7 @@ My personal digital portfolio showcasing my work, skills and developer journey.
 
 ### CONTRIBUTION SNAKE
 
-<img src="https://raw.githubusercontent.com/komalkant-mohapatro/komalkant-mohapatro/output/github-contribution-grid-snake-dark.svg" width="100%">
+<img src="https://raw.githubusercontent.com/komalkant-mohapatro/komalkant-mohapatro/output/snake-dark.svg" width="100%">
 
 </div>
 
